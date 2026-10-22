@@ -119,20 +119,17 @@ subcortical <- c(
   brainstem
 )
 
-colours <- grDevices::col2rgb(grDevices::hcl(
-  h = seq(15, 375, length.out = length(volume_idx) + 1)[
-    seq_along(volume_idx)
-  ],
-  l = 65,
-  c = 100
-))
-
+# No colours here. Spreading hues across the whole volume's 122 indices
+# and letting each atlas take its own slice is what made the subcortical
+# atlas eight shades of cyan: any run of consecutive indices comes out as
+# one narrow band. The pipeline paints each atlas separately, across the
+# whole colour circle, when the table carries no colours at all.
 lut <- data.frame(
   idx = volume_idx,
   label = sprintf("region_%04d", volume_idx),
-  R = as.integer(colours["red", ]),
-  G = as.integer(colours["green", ]),
-  B = as.integer(colours["blue", ]),
+  R = 0L,
+  G = 0L,
+  B = 0L,
   A = 0L,
   type = dplyr::case_when(
     volume_idx %in% cerebellar ~ "cerebellar",
@@ -156,7 +153,7 @@ atlases <- create_wholebrain_from_volume(
   input_lut = lut,
   atlas_name = "mcalt",
   output_dir = "data-raw",
-  registration = "header",
+  projection_opts = list(registration = "header"),
   skip_existing = TRUE,
   cleanup = FALSE,
   steps = 1:4
@@ -182,11 +179,17 @@ atlases <- create_wholebrain_from_volume(
 # Whichever way it is tuned, both passes stay on "chaikin": the default
 # "close" is a morphological closing, and it fills every sulcus narrower than
 # the smoothing distance whatever the keep is set to.
+# Seven slabs, and the structures here are small enough that most of them
+# drew a few specks on grey: axial_1 showed 5 of the 16 regions across 17%
+# of the panel. Kept the slab that draws the most regions in each plane:
+# axial_2 (16 regions, 35% of the panel), coronal_2 (13, 39%) and
+# sagittal_left (10, 44%). Every region is still drawn.
 .mcalt_subcortical <- atlases$subcortical |>
   atlas_simplify(keep = 0.5, exclude = "^cortex") |>
   atlas_simplify(keep = 0.9, labels = "^cortex") |>
   atlas_smooth(smoothness = 0.4, method = "chaikin", exclude = "^cortex") |>
-  atlas_smooth(smoothness = 0.2, method = "chaikin", labels = "^cortex")
+  atlas_smooth(smoothness = 0.2, method = "chaikin", labels = "^cortex") |>
+  atlas_view_keep(c("axial_2", "coronal_2", "sagittal_left"))
 
 # --- Cerebellum -------------------------------------------------------------
 # The cerebellar pipeline projects onto the SUIT flatmap, so the parcels have
@@ -251,24 +254,6 @@ cerebellar_lut$label <- paste(
   atlas_simplify(.mcalt_cerebellar, keep = 0.2),
   smoothness = 0.4,
   method = "chaikin"
-)
-
-# The whole-volume palette spreads 122 hues over the colour wheel, so any 26
-# consecutive indices come out as one narrow band of it. Re-spreading the
-# hues across the cerebellar atlas alone makes its lobules tell apart.
-cerebellar_labels <- atlas_labels(.mcalt_cerebellar)
-cerebellar_hues <- seq(
-  15,
-  375,
-  length.out = length(cerebellar_labels) + 1
-)[seq_along(cerebellar_labels)]
-set.seed(3)
-.mcalt_cerebellar <- set_atlas_palette(
-  .mcalt_cerebellar,
-  stats::setNames(
-    sample(grDevices::hcl(h = cerebellar_hues, c = 100, l = 65)),
-    cerebellar_labels
-  )
 )
 
 usethis::use_data(

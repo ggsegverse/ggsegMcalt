@@ -186,9 +186,9 @@ atlases <- create_wholebrain_from_volume(
 # sagittal_left (10, 44%). Every region is still drawn.
 .mcalt_subcortical <- atlases$subcortical |>
   atlas_simplify(keep = 0.5, exclude = "^cortex") |>
-  atlas_simplify(keep = 0.9, labels = "^cortex") |>
+  atlas_simplify(keep = 0.9, pattern = "^cortex") |>
   atlas_smooth(smoothness = 0.4, method = "chaikin", exclude = "^cortex") |>
-  atlas_smooth(smoothness = 0.2, method = "chaikin", labels = "^cortex") |>
+  atlas_smooth(smoothness = 0.2, method = "chaikin", pattern = "^cortex") |>
   atlas_view_keep(c("axial_2", "coronal_2", "sagittal_left"))
 
 # --- Cerebellum -------------------------------------------------------------

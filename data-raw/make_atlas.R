@@ -184,9 +184,9 @@ atlases <- create_wholebrain_from_volume(
 # the smoothing distance whatever the keep is set to.
 .mcalt_subcortical <- atlases$subcortical |>
   atlas_simplify(keep = 0.5, exclude = "^cortex") |>
-  atlas_simplify(keep = 0.9, labels = "^cortex") |>
+  atlas_simplify(keep = 0.9, pattern = "^cortex") |>
   atlas_smooth(smoothness = 0.4, method = "chaikin", exclude = "^cortex") |>
-  atlas_smooth(smoothness = 0.2, method = "chaikin", labels = "^cortex")
+  atlas_smooth(smoothness = 0.2, method = "chaikin", pattern = "^cortex")
 
 # --- Cerebellum -------------------------------------------------------------
 # The cerebellar pipeline projects onto the SUIT flatmap, so the parcels have

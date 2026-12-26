@@ -10,7 +10,6 @@
 #'   \doi{10.1016/j.jalz.2017.06.1071}
 #'
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' mcalt_cortical()

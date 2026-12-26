@@ -10,8 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegMcalt.png)](https://ggseg.r-universe.dev/ggsegMcalt)
 <!-- badges: end -->
 
-MCALT (Mayo Clinic Adult Lifespan Template) atlas for the ggseg
-ecosystem.
+MCALT (Mayo Clinic Adult Lifespan Template) atlas for the ggsegverse.
 
 ## Installation
 

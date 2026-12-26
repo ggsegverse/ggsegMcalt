@@ -22,8 +22,9 @@ Schwarz CG, et al. (2017). Alzheimer's & Dementia, 13(7):P1071.
 \doi{10.1016/j.jalz.2017.06.1071}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{mcalt_subcortical}()}
+Other ggseg_atlases:
+\code{\link[=mcalt_cerebellar]{mcalt_cerebellar()}},
+\code{\link[=mcalt_subcortical]{mcalt_subcortical()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}

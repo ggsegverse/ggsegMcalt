@@ -3,4 +3,4 @@
 export(mcalt_cerebellar)
 export(mcalt_cortical)
 export(mcalt_subcortical)
-import(ggseg.formats)
+importFrom(ggseg.formats,is_ggseg_atlas)

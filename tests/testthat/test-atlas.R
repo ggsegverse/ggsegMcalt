@@ -31,40 +31,34 @@ describe("mcalt atlas structure", {
   })
 
   it("has atlas name and type", {
-    expect_equal(ggseg.formats::atlas_type(atlases$mcalt_cortical), "cortical")
-    expect_equal(
+    expect_identical(
+      ggseg.formats::atlas_type(atlases$mcalt_cortical),
+      "cortical"
+    )
+    expect_identical(
       ggseg.formats::atlas_type(atlases$mcalt_subcortical),
       "subcortical"
     )
-    expect_equal(
+    expect_identical(
       ggseg.formats::atlas_type(atlases$mcalt_cerebellar),
       "cerebellar"
     )
     for (atlas in atlases) {
-      expect_true(nchar(ggseg.formats::atlas_name(atlas)) > 0)
+      expect_gt(nchar(ggseg.formats::atlas_name(atlas)), 0)
     }
   })
 
   it("has non-empty core", {
-    expect_equal(
-      length(ggseg.formats::atlas_labels(atlases$mcalt_cortical)),
-      80
-    )
-    expect_equal(
-      length(ggseg.formats::atlas_labels(atlases$mcalt_subcortical)),
-      16
-    )
-    expect_equal(
-      length(ggseg.formats::atlas_labels(atlases$mcalt_cerebellar)),
-      26
-    )
+    expect_length(ggseg.formats::atlas_labels(atlases$mcalt_cortical), 80)
+    expect_length(ggseg.formats::atlas_labels(atlases$mcalt_subcortical), 16)
+    expect_length(ggseg.formats::atlas_labels(atlases$mcalt_cerebellar), 26)
   })
 })
 
 describe("mcalt 3D rendering support", {
   it("has a mesh per subcortical structure", {
     meshes <- ggseg.formats::atlas_meshes(atlases$mcalt_subcortical)
-    expect_equal(
+    expect_identical(
       nrow(meshes),
       length(ggseg.formats::atlas_labels(atlases$mcalt_subcortical))
     )
@@ -106,7 +100,7 @@ describe("mcalt data quality", {
       )
       for (labels in by_hemi) {
         labels <- labels[!is.na(labels)]
-        expect_equal(length(labels), length(unique(labels)))
+        expect_length(labels, length(unique(labels)))
       }
     }
   })
@@ -150,9 +144,9 @@ describe("mcalt cerebellum", {
 
   it("keeps the vermis on the cerebellum, on its own hemisphere", {
     hemis <- ggseg.formats::atlas_core(atlases$mcalt_cerebellar)$hemi
-    expect_equal(sum(hemis == "midline"), 8)
-    expect_equal(sum(hemis == "left"), 9)
-    expect_equal(sum(hemis == "right"), 9)
+    expect_identical(sum(hemis == "midline"), 8L)
+    expect_identical(sum(hemis == "left"), 9L)
+    expect_identical(sum(hemis == "right"), 9L)
   })
 
   it("keeps the brain stem with the subcortical structures", {

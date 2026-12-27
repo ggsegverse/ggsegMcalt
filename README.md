@@ -37,6 +37,7 @@ pak::pak("ggsegverse/ggsegMcalt")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegMcalt)
 
 plot(mcalt_cortical())

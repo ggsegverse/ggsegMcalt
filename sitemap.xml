@@ -1,15 +1,15 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/copilot-instructions.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/ggsegMcalt-package.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/mcalt_cerebellar.html</loc></url>
-<url><loc>/reference/mcalt_cortical.html</loc></url>
-<url><loc>/reference/mcalt_subcortical.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/404.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/LICENSE-text.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/LICENSE.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/authors.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/copilot-instructions.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/news/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/reference/ggsegMcalt-package.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/reference/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/reference/mcalt_cerebellar.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/reference/mcalt_cortical.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegMcalt/reference/mcalt_subcortical.html</loc></url>
 </urlset>
 

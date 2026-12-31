@@ -14,13 +14,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegMcalt/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegMcalt: MCALT Atlas for the
-'ggseg' Ecosystem*. R package version 2.0.1,
+'ggseg' Ecosystem*. R package version 2.0.2,
 <https://ggsegverse.github.io/ggsegMcalt/>.
 
     @Manual{,
       title = {ggsegMcalt: MCALT Atlas for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 2.0.1},
+      note = {R package version 2.0.2},
       url = {https://ggsegverse.github.io/ggsegMcalt/},
     }

@@ -43,16 +43,16 @@ mcalt_cerebellar()
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
 #>     hemi           region                  label          display
-#> 1   left cerebellum crus1  left_Cerebellum_Crus1 Cerebellum_Crus1
-#> 2  right cerebellum crus1 right_Cerebellum_Crus1 Cerebellum_Crus1
-#> 3   left cerebellum crus2  left_Cerebellum_Crus2 Cerebellum_Crus2
-#> 4  right cerebellum crus2 right_Cerebellum_Crus2 Cerebellum_Crus2
-#> 5   left     cerebellum 3      left_Cerebellum_3     Cerebellum_3
-#> 6  right     cerebellum 3     right_Cerebellum_3     Cerebellum_3
-#> 7   left   cerebellum 4 5    left_Cerebellum_4_5   Cerebellum_4_5
-#> 8  right   cerebellum 4 5   right_Cerebellum_4_5   Cerebellum_4_5
-#> 9   left     cerebellum 6      left_Cerebellum_6     Cerebellum_6
-#> 10 right     cerebellum 6     right_Cerebellum_6     Cerebellum_6
+#> 1   left cerebellum crus1  left_Cerebellum_Crus1 Cerebellum Crus1
+#> 2  right cerebellum crus1 right_Cerebellum_Crus1 Cerebellum Crus1
+#> 3   left cerebellum crus2  left_Cerebellum_Crus2 Cerebellum Crus2
+#> 4  right cerebellum crus2 right_Cerebellum_Crus2 Cerebellum Crus2
+#> 5   left     cerebellum 3      left_Cerebellum_3     Cerebellum 3
+#> 6  right     cerebellum 3     right_Cerebellum_3     Cerebellum 3
+#> 7   left   cerebellum 4 5    left_Cerebellum_4_5   Cerebellum 4 5
+#> 8  right   cerebellum 4 5   right_Cerebellum_4_5   Cerebellum 4 5
+#> 9   left     cerebellum 6      left_Cerebellum_6     Cerebellum 6
+#> 10 right     cerebellum 6     right_Cerebellum_6     Cerebellum 6
 #> ... with 16 more rows
 if (FALSE) plot(mcalt_cerebellar()) # \dontrun{}
 ```

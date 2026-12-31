@@ -42,15 +42,15 @@ mcalt_cortical()
 #> ────────────────────────────────────────────────────────────────────────────────
 #>    hemi           region                 label          display
 #> 1  left       precentral       lh_Precentral_L       Precentral
-#> 2  left      frontal sup      lh_Frontal_Sup_L      Frontal_Sup
-#> 3  left  frontal sup orb  lh_Frontal_Sup_Orb_L  Frontal_Sup_Orb
-#> 4  left      frontal mid      lh_Frontal_Mid_L      Frontal_Mid
-#> 5  left  frontal mid orb  lh_Frontal_Mid_Orb_L  Frontal_Mid_Orb
-#> 6  left frontal inf oper lh_Frontal_Inf_Oper_L Frontal_Inf_Oper
-#> 7  left  frontal inf tri  lh_Frontal_Inf_Tri_L  Frontal_Inf_Tri
-#> 8  left  frontal inf orb  lh_Frontal_Inf_Orb_L  Frontal_Inf_Orb
-#> 9  left    rolandic oper    lh_Rolandic_Oper_L    Rolandic_Oper
-#> 10 left  supp motor area  lh_Supp_Motor_Area_L  Supp_Motor_Area
+#> 2  left      frontal sup      lh_Frontal_Sup_L      Frontal Sup
+#> 3  left  frontal sup orb  lh_Frontal_Sup_Orb_L  Frontal Sup Orb
+#> 4  left      frontal mid      lh_Frontal_Mid_L      Frontal Mid
+#> 5  left  frontal mid orb  lh_Frontal_Mid_Orb_L  Frontal Mid Orb
+#> 6  left frontal inf oper lh_Frontal_Inf_Oper_L Frontal Inf Oper
+#> 7  left  frontal inf tri  lh_Frontal_Inf_Tri_L  Frontal Inf Tri
+#> 8  left  frontal inf orb  lh_Frontal_Inf_Orb_L  Frontal Inf Orb
+#> 9  left    rolandic oper    lh_Rolandic_Oper_L    Rolandic Oper
+#> 10 left  supp motor area  lh_Supp_Motor_Area_L  Supp Motor Area
 #> ... with 70 more rows
 if (FALSE) plot(mcalt_cortical()) # \dontrun{}
 ```

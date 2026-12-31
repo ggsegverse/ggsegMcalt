@@ -151,7 +151,7 @@ describe("mcalt cerebellum", {
 
   it("keeps the brain stem with the subcortical structures", {
     subcortical <- ggseg.formats::atlas_display(atlases$mcalt_subcortical)
-    expect_true(all(c("Pons", "Dorsal_Mesopontine") %in% subcortical))
+    expect_true(all(c("Pons", "Dorsal Mesopontine") %in% subcortical))
     expect_false(any(grepl("^(Cerebellum|Vermis)", subcortical)))
   })
 
